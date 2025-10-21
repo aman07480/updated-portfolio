@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "profile-picture",
+      "description": "Aman Tamboli's profile picture",
+      "imageUrl": "https://picsum.photos/seed/aman/400/400",
+      "imageHint": "profile portrait"
+    },
+    {
+      "id": "about-image",
+      "description": "A decorative image for the about section",
+      "imageUrl": "https://picsum.photos/seed/workspace/600/400",
+      "imageHint": "workspace desk"
+    }
+  ]
+}
